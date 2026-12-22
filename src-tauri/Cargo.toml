@@ -3,6 +3,7 @@ name = "refcanvas"
 version = "0.1.0"
 description = "A fast reference canvas for Windows"
 edition = "2021"
+license = "MIT"
 
 [lib]
 name = "refcanvas_lib"

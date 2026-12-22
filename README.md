@@ -36,6 +36,10 @@
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | حفظ |
 | <kbd>Ctrl</kbd>+<kbd>E</kbd> | مشاركة كصفحة ويب |
 
+### الترخيص
+
+المشروع مرخّص بموجب [MIT](LICENSE): يمكنك استخدامه وتعديله وتوزيعه، بشرط إبقاء إشعار الحقوق.
+
 </div>
 
 ## English
@@ -96,3 +100,7 @@ cargo test --lib --manifest-path src-tauri/Cargo.toml
 | `.html` | A read-only viewer with every file inside it. No paths from your computer are written to it. |
 
 Built with [Tauri](https://tauri.app), TypeScript and [PDF.js](https://mozilla.github.io/pdf.js/).
+
+### License
+
+[MIT](LICENSE)
