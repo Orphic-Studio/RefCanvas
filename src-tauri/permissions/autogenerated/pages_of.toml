@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-pages-of"
+description = "Enables the pages_of command without any pre-configured scope."
+commands.allow = ["pages_of"]
+
+[[permission]]
+identifier = "deny-pages-of"
+description = "Denies the pages_of command without any pre-configured scope."
+commands.deny = ["pages_of"]

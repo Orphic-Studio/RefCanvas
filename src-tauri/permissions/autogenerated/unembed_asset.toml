@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-unembed-asset"
+description = "Enables the unembed_asset command without any pre-configured scope."
+commands.allow = ["unembed_asset"]
+
+[[permission]]
+identifier = "deny-unembed-asset"
+description = "Denies the unembed_asset command without any pre-configured scope."
+commands.deny = ["unembed_asset"]

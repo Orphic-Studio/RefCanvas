@@ -1,0 +1,6 @@
+.viewer-name { max-width: min(46vw, 420px); padding: 0 9px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 34px; }
+#stage { cursor: grab; }
+#ui > .viewer-loading { position: absolute; inset: 0; display: grid; place-content: center; color: var(--muted); pointer-events: none; }
+.toast { width: max-content; text-align: center; }
+/* Where webpage.rs keeps the files. */
+refcanvas-data { display: none; }

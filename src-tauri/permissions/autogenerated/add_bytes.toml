@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-add-bytes"
+description = "Enables the add_bytes command without any pre-configured scope."
+commands.allow = ["add_bytes"]
+
+[[permission]]
+identifier = "deny-add-bytes"
+description = "Denies the add_bytes command without any pre-configured scope."
+commands.deny = ["add_bytes"]

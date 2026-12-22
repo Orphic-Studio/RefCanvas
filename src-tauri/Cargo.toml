@@ -1,0 +1,44 @@
+[package]
+name = "refcanvas"
+version = "0.1.0"
+description = "A fast reference canvas for Windows"
+edition = "2021"
+
+[lib]
+name = "refcanvas_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+# float_roundtrip: positions must come back exactly as saved.
+serde_json = { version = "1", features = ["float_roundtrip"] }
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "gif", "webp", "bmp", "tiff", "ico", "tga", "rayon"] }
+zip = { version = "9.10.0", default-features = false, features = ["deflate"] }
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "http2", "gzip", "brotli"] }
+scraper = "0.29.0"
+url = "2.5.9"
+percent-encoding = "2.3.2"
+encoding_rs = "0.8.44"
+pathdiff = "0.2.3"
+uuid = { version = "1.29.3", features = ["v4"] }
+tokio = { version = "1.55.0", features = ["macros"] }
+opener = { version = "0.9.0", features = ["reveal"] }
+webview2-com = "0.39.1"
+windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_Imaging", "Win32_System_Com", "Win32_System_Ole", "Win32_System_Variant", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }
+base64 = "0.23.1"
+
+# Decoding and hashing are far too slow unoptimized; only our own code stays in debug mode.
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = 3
+strip = true
